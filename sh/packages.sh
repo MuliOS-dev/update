@@ -43,7 +43,7 @@ PACKAGES=(
     "7zip"
     "python-pip"
     "pyside6"
-    "qt-base"
+    "qt6-base"
 )
 
 # Packages passed directly to the script.
