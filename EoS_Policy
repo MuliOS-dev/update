@@ -1,0 +1,10 @@
+# End of Support Policy
+# This file serves as a safeguard to keep unsupported MuliOS PCs from downloading up-to-date software which is not recommended for older versions.
+# Once this policy is enforced on your computer, you cannot opt-out.
+
+# UNSUPPORTED_VERSIONS:
+A26.07.03S
+A26.07.02S
+A26.07.02C
+A26.07.01C
+26.11.26-beta.6
